@@ -1,0 +1,5 @@
+require('minimal.options')
+require('minimal.keymaps')
+require('minimal.autocmd')
+require('minimal.command')
+require('minimal.plugins')
